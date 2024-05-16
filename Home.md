@@ -5,6 +5,8 @@ Learning the Markdown Syntax
 1. [Multiplication Table-ish](#Multiplication-Table-ish)
 2. [Table About Domestic Pets](#Table-About-Domestic-Pets)
 3. [Table About Domestic Pets](#table-about-domestic-pets-1)
+-3.1 [Random Subheading](#random-subheading)
+4. [Pictures of Cute Pets](#pictures-of-cute-pets)
 
 ## Multiplication Table-ish
 1x1 | 2x2 | 3x3
@@ -21,6 +23,10 @@ Bord | Flying things that sqwuak and peck
 ## Table About Domestic Pets
 I wrote this header to play around with duplicate headers to see the URL differences
 
+### Random Subheading
+Trying to add a subheading to the TOC
+
+## Pictures of Cute Pets
 ![chow chow](https://github.com/jansencir/practice_repository/blob/main/chow_chow.jpeg)
 ![tuxedo car](https://github.com/jansencir/practice_repository/blob/main/tuxedo_cat.jpeg)
 ![bord](https://github.com/jansencir/practice_repository/blob/main/cockatiel.jpeg)
