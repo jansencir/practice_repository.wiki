@@ -17,6 +17,8 @@ Dog | Silly goofs that bork
 Cat | Schemey things that mow
 Bord | Flying things that sqwuak and peck
 
+## Table About Domestic Pets
+
 ![chow chow](https://github.com/jansencir/practice_repository/blob/main/chow_chow.jpeg)
 ![tuxedo car](https://github.com/jansencir/practice_repository/blob/main/tuxedo_cat.jpeg)
 ![bord](https://github.com/jansencir/practice_repository/blob/main/cockatiel.jpeg)
