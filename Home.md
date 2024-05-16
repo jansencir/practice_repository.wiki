@@ -20,4 +20,5 @@ Dog | Silly goofs that bork
 Cat | Schemey things that mow
 Bord | Flying things that sqwuak and peck
 
+[click here to look at cute pets](https://www.google.com/search?sca_esv=94fa641d5e31d942&sca_upv=1&sxsrf=ADLYWIKy2CppucCsva_GWB3h_9rWyw6MmQ:1715846876971&q=cute+pet+pictures&tbm=isch&source=lnms&prmd=isvnbtz&sa=X&sqi=2&ved=2ahUKEwig0Nzc25GGAxXQj-4BHRttA4IQ0pQJegQIERAB)
 
