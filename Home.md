@@ -5,7 +5,8 @@ Learning the Markdown Syntax
 1. [Multiplication Table-ish](#Multiplication-Table-ish)
 2. [Table About Domestic Pets](#Table-About-Domestic-Pets)
 3. [Table About Domestic Pets](#table-about-domestic-pets-1)
--3.1 [Random Subheading](#random-subheading)
+    - 3.1 [Random Subheading](#random-subheading)
+        - 3.1.1 [Subheading to a Subheading](#Subheading-to-a-Subheading)
 4. [Pictures of Cute Pets](#pictures-of-cute-pets)
 
 ## Multiplication Table-ish
@@ -26,6 +27,9 @@ I wrote this header to play around with duplicate headers to see the URL differe
 ### Random Subheading
 Trying to add a subheading to the TOC
 
+#### Subheading to a Subheading
+Adding a subheading to a subheading
+
 ## Pictures of Cute Pets
 ![chow chow](https://github.com/jansencir/practice_repository/blob/main/chow_chow.jpeg)
 ![tuxedo car](https://github.com/jansencir/practice_repository/blob/main/tuxedo_cat.jpeg)
@@ -33,6 +37,13 @@ Trying to add a subheading to the TOC
 
 
 [click here to look at cute pets](https://www.google.com/search?sca_esv=94fa641d5e31d942&sca_upv=1&sxsrf=ADLYWIKy2CppucCsva_GWB3h_9rWyw6MmQ:1715846876971&q=cute+pet+pictures&tbm=isch&source=lnms&prmd=isvnbtz&sa=X&sqi=2&ved=2ahUKEwig0Nzc25GGAxXQj-4BHRttA4IQ0pQJegQIERAB)
+
+<div align=”left”>
+	<a href=”https://www.youtube.com/watch?v=Mx_7uZhKL84”>
+		<img src=”https://i.ytimg.com/vi/Mx_7uZhKL84/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCpCgsEqNsHJkzpWhyvr8g3P75wTg” style=”width:100%,”>
+	</a>
+</div>
+
 
  
 
