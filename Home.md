@@ -18,5 +18,6 @@ Pet | Description
 --- | ---
 Dog | Silly goofs that bork
 Cat | Schemey things that mow
+Bord | Flying things that sqwuak and peck
 
 
