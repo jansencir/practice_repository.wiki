@@ -1,24 +1,28 @@
-# Heading 1
-
+Welcome to the practice_repository wiki!
 Learning the Markdown Syntax
 
-## Heading 2
+## Table of Contents
+1. [Multiplication Table-ish](#Multiplication-Table-ish)
+2. [Table About Domestic Pets](#Table-About-Domestic-Pets)
 
-### Heading 3
-
-Welcome to the practice_repository wiki!
-
-### Create a Table
+## Multiplication Table-ish
 1x1 | 2x2 | 3x3
 --- | --- | ---
 Answer: 1 | Answer: 4 | Answer: 9
 
-### Table About Domestic Animals
+## Table About Domestic Pets
 Pet | Description
 --- | ---
 Dog | Silly goofs that bork
 Cat | Schemey things that mow
 Bord | Flying things that sqwuak and peck
 
+![chow chow](https://github.com/jansencir/practice_repository/blob/main/chow_chow.jpeg)
+![tuxedo car](https://github.com/jansencir/practice_repository/blob/main/tuxedo_cat.jpeg)
+![bord](https://github.com/jansencir/practice_repository/blob/main/cockatiel.jpeg)
+
+
 [click here to look at cute pets](https://www.google.com/search?sca_esv=94fa641d5e31d942&sca_upv=1&sxsrf=ADLYWIKy2CppucCsva_GWB3h_9rWyw6MmQ:1715846876971&q=cute+pet+pictures&tbm=isch&source=lnms&prmd=isvnbtz&sa=X&sqi=2&ved=2ahUKEwig0Nzc25GGAxXQj-4BHRttA4IQ0pQJegQIERAB)
+
+ 
 
