@@ -40,16 +40,22 @@ Adding a subheading to a subheading
 
 ### HTML Style of Adding a Video of Pets
 
-<div align=”left”>
-	<a href=”https://www.youtube.com/watch?v=Mx_7uZhKL84”>
-		<img src=”https://i.ytimg.com/vi/Mx_7uZhKL84/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCpCgsEqNsHJkzpWhyvr8g3P75wTg” style=”width:100%;”>
-	</a>
+<div align=”left”> 
+	<a href=”https://www.youtube.com/watch?v=Mx_7uZhKL84”> 
+		<img src=”https://i.ytimg.com/vi/Mx_7uZhKL84/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCpCgsEqNsHJkzpWhyvr8g3P75wTg” style=”width:100%;”> 
+	</a> 
+</div>
+
+<div align="left"> 
+	<a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk"> 
+		<img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;"> 
+	</a> 
 </div>
 
 If a video does not shows up above this text it did not work
 Will try to make it work again... but not now, I've been stuck on it since last night
 
-### YouTube Video of Pets
+### Markdown Style of Adding a Video of Pets
 [![Dog with Mini Cars](https://i.ytimg.com/vi/Mx_7uZhKL84/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCpCgsEqNsHJkzpWhyvr8g3P75wTg)](https://www.youtube.com/watch?v=Mx_7uZhKL84 "German Shepherd Puppy Meets Mom Cat with Newborn Kittens for the First Time")
  
 
