@@ -46,6 +46,9 @@ Adding a subheading to a subheading
 	</a>
 </div>
 
+If a video does not shows up above this text it did not work
+Will try to make it work again... but not now, I've been stuck on it since last night
+
 ### YouTube Video of Pets
 [![Dog with Mini Cars](https://i.ytimg.com/vi/Mx_7uZhKL84/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCpCgsEqNsHJkzpWhyvr8g3P75wTg)](https://www.youtube.com/watch?v=Mx_7uZhKL84 "German Shepherd Puppy Meets Mom Cat with Newborn Kittens for the First Time")
  
