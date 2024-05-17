@@ -35,12 +35,19 @@ Adding a subheading to a subheading
 ![tuxedo car](https://github.com/jansencir/practice_repository/blob/main/tuxedo_cat.jpeg)
 ![bord](https://github.com/jansencir/practice_repository/blob/main/cockatiel.jpeg)
 
+## HTML Style Pictures of Cute Pets
+Goal was to resize items because I couldn't do it with the Markdown style
+
+<img src="https://raw.githubusercontent.com/jansencir/practice_repository/main/chow_chow.jpeg" width="500"> <br>
+<img src="https://raw.githubusercontent.com/jansencir/practice_repository/main/tuxedo_cat.jpeg" width="500"> <br>
+<img src="https://raw.githubusercontent.com/jansencir/practice_repository/main/cockatiel.jpeg" width="500">
+
 
 [click here to look at cute pets](https://www.google.com/search?sca_esv=94fa641d5e31d942&sca_upv=1&sxsrf=ADLYWIKy2CppucCsva_GWB3h_9rWyw6MmQ:1715846876971&q=cute+pet+pictures&tbm=isch&source=lnms&prmd=isvnbtz&sa=X&sqi=2&ved=2ahUKEwig0Nzc25GGAxXQj-4BHRttA4IQ0pQJegQIERAB)
 
 ### HTML Style of Adding a Video of Pets
 
-<div align="left”> 
+<div align="left"> 
 	<a href=”https://www.youtube.com/watch?v=Mx_7uZhKL84”> 
 		<img src="https://img.youtube.com/vi/Mx_7uZhKL84/0.jpg" style="width:100%;"> 
 	</a> 
@@ -53,17 +60,13 @@ Adding a subheading to a subheading
 </div>
 
 
-If a video does not shows up above this text it did not work
+If a video does not shows up above this text it did not work. <br>
+Will try to make it work again... but not now, I've been stuck on it since last night.
 
-Will try to make it work again... but not now, I've been stuck on it since last night
-
-Figured out why the HTML Version wasn't working:
-
-    -I typed the initial HTML Code in Google Docs and it was using these quotes > ”
-
-    -GitHub Wiki Markdown uses this > "
-
-    -Google Docs has a curve to it ( ” ), GitHub Wiki Markdown is just straight ( " )
+Figured out why the HTML Version wasn't working for my video:
+- I typed the initial HTML Code in Google Docs and it was using these quotes > ”
+- GitHub Wiki Markdown uses this > "
+- Google Docs has a curve to it ( ” ), GitHub Wiki Markdown is just straight ( " )
 
 ### Markdown Style of Adding a Video of Pets
 [![Dog with Mini Cars](https://i.ytimg.com/vi/Mx_7uZhKL84/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCpCgsEqNsHJkzpWhyvr8g3P75wTg)](https://www.youtube.com/watch?v=Mx_7uZhKL84 "German Shepherd Puppy Meets Mom Cat with Newborn Kittens for the First Time")
