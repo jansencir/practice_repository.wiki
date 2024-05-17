@@ -40,20 +40,30 @@ Adding a subheading to a subheading
 
 ### HTML Style of Adding a Video of Pets
 
-<div align=”left”> 
+<div align="left”> 
 	<a href=”https://www.youtube.com/watch?v=Mx_7uZhKL84”> 
-		<img src=”https://i.ytimg.com/vi/Mx_7uZhKL84/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCpCgsEqNsHJkzpWhyvr8g3P75wTg” style=”width:100%;”> 
+		<img src="https://img.youtube.com/vi/Mx_7uZhKL84/0.jpg" style="width:100%;"> 
 	</a> 
 </div>
 
 <div align="left"> 
 	<a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk"> 
-		<img src="![dog and baby cars](https://github.com/jansencir/practice_repository/blob/main/dog_n_cars.jpeg)" style="width:100%;"> 
+		<img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;"> 
 	</a> 
 </div>
 
+
 If a video does not shows up above this text it did not work
+
 Will try to make it work again... but not now, I've been stuck on it since last night
+
+Figured out why the HTML Version wasn't working:
+
+    -I typed the initial HTML Code in Google Docs and it was using these quotes > ”
+
+    -GitHub Wiki Markdown uses this > "
+
+    -Google Docs has a curve to it ( ” ), GitHub Wiki Markdown is just straight ( " )
 
 ### Markdown Style of Adding a Video of Pets
 [![Dog with Mini Cars](https://i.ytimg.com/vi/Mx_7uZhKL84/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCpCgsEqNsHJkzpWhyvr8g3P75wTg)](https://www.youtube.com/watch?v=Mx_7uZhKL84 "German Shepherd Puppy Meets Mom Cat with Newborn Kittens for the First Time")
