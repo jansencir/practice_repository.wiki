@@ -1,5 +1,6 @@
 Welcome to the practice_repository wiki!
-Learning the Markdown Syntax
+Learning the Markdown Syntax <br>
+Words
 
 ## Table of Contents
 1. [Multiplication Table-ish](#Multiplication-Table-ish)
